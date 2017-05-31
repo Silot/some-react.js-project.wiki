@@ -16,6 +16,6 @@ We don't make assumptions about the rest of your technology stack, so you can de
 
 React can also render on the server using Node and power mobile apps using React Native.
 
-sources: [React](https://facebook.github.io/react/)
-
+sources: [React - about](https://facebook.github.io/react/)
+         [React - install]https://facebook.github.io/react/docs/installation.html
 
